@@ -17,11 +17,11 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1795885156108">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1795885156108" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1795907056147">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1795907056147" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Boston,_Massachusetts">Boston</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        41h 5m 16s    ████████████░░░░░░░░░░░░░  45.90%
-TypeScript     15h 26m 20s   █████░░░░░░░░░░░░░░░░░░░░  17.25%
-Markdown       8h 39m 58s    ███░░░░░░░░░░░░░░░░░░░░░░  9.68%
-Text           7h 5m 49s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.93%
-HTML           3h 24m 42s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.81%
+unknown        43h 11m 59s   ████████████░░░░░░░░░░░░░  46.85%
+TypeScript     15h 28m 27s   █████░░░░░░░░░░░░░░░░░░░░  16.78%
+Markdown       8h 45m 59s    ███░░░░░░░░░░░░░░░░░░░░░░  9.51%
+Text           7h 8m 39s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.75%
+HTML           3h 29m 46s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.79%
 
 💼 Projects:
-mytholog       29h 28m 56s   ███████████░░░░░░░░░░░░░░  40.98%
-matmanna       14h 5m 47s    █████░░░░░░░░░░░░░░░░░░░░  19.59%
-marmalade-v2   7h 4m 45s     ███░░░░░░░░░░░░░░░░░░░░░░  9.84%
-openmotion     5h 34m 51s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.76%
-plinth         3h 0m 26s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.18%
+mytholog       30h 29m 14s   ███████████░░░░░░░░░░░░░░  41.16%
+matmanna       14h 5m 47s    █████░░░░░░░░░░░░░░░░░░░░  19.03%
+marmalade-v2   7h 4m 45s     ███░░░░░░░░░░░░░░░░░░░░░░  9.56%
+openmotion     5h 34m 51s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.53%
+omnifork       3h 38m 3s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.91%
 
-Total: 46 hrs 45 mins
+Total: 48 hrs 43 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
