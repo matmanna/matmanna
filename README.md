@@ -17,8 +17,8 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1795962459975">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1795962459975" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1795988956701">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1795988956701" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        37h 43m 1s    █████████████░░░░░░░░░░░░  50.66%
-TypeScript     11h 52m 34s   ████░░░░░░░░░░░░░░░░░░░░░  15.95%
-Markdown       7h 30m 37s    ███░░░░░░░░░░░░░░░░░░░░░░  10.09%
-Text           3h 48m 37s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.12%
-JavaScript     2h 57m 28s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.97%
+unknown        38h 5m 53s    █████████████░░░░░░░░░░░░  50.82%
+TypeScript     11h 52m 34s   ████░░░░░░░░░░░░░░░░░░░░░  15.84%
+Markdown       7h 38m 49s    ███░░░░░░░░░░░░░░░░░░░░░░  10.20%
+Text           3h 48m 37s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.08%
+JavaScript     2h 57m 28s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.95%
 
 💼 Projects:
-mytholog       30h 44m 2s    ██████████████░░░░░░░░░░░  54.27%
-matmanna       7h 33m 31s    ████░░░░░░░░░░░░░░░░░░░░░  13.35%
-marmalade-v2   5h 7m 55s     ███░░░░░░░░░░░░░░░░░░░░░░  9.06%
-plinth         3h 0m 26s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.31%
-slacker-news   2h 9m 16s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.80%
+mytholog       30h 46m 2s    ██████████████░░░░░░░░░░░  53.91%
+matmanna       7h 44m 54s    ████░░░░░░░░░░░░░░░░░░░░░  13.58%
+marmalade-v2   5h 20m 39s    ███░░░░░░░░░░░░░░░░░░░░░░  9.36%
+plinth         3h 0m 26s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.27%
+slacker-news   2h 9m 16s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.78%
 
-Total: 41 hrs 19 mins
+Total: 41 hrs 46 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
