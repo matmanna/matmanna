@@ -17,17 +17,17 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1795988956701">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1795988956701" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1796006698544">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1796006698544" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(2 days ago)**
-- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(3 days ago)**
-- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(6 days ago)**
+- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(3 days ago)**
+- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(4 days ago)**
+- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 week ago)**
 - [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(1 week ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(1 month ago)**
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(1 month ago)**
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        38h 5m 53s    █████████████░░░░░░░░░░░░  50.82%
-TypeScript     11h 52m 34s   ████░░░░░░░░░░░░░░░░░░░░░  15.84%
-Markdown       7h 38m 49s    ███░░░░░░░░░░░░░░░░░░░░░░  10.20%
-Text           3h 48m 37s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.08%
-JavaScript     2h 57m 28s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.95%
+unknown        38h 29m 28s   █████████████░░░░░░░░░░░░  51.05%
+TypeScript     11h 52m 34s   ████░░░░░░░░░░░░░░░░░░░░░  15.75%
+Markdown       7h 40m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  10.19%
+Text           3h 48m 37s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.05%
+JavaScript     2h 57m 28s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.92%
 
 💼 Projects:
-mytholog       30h 46m 2s    ██████████████░░░░░░░░░░░  53.91%
-matmanna       7h 44m 54s    ████░░░░░░░░░░░░░░░░░░░░░  13.58%
-marmalade-v2   5h 20m 39s    ███░░░░░░░░░░░░░░░░░░░░░░  9.36%
-plinth         3h 0m 26s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.27%
-slacker-news   2h 9m 16s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.78%
+mytholog       30h 47m 16s   ██████████████░░░░░░░░░░░  53.53%
+matmanna       7h 44m 54s    ████░░░░░░░░░░░░░░░░░░░░░  13.47%
+marmalade-v2   5h 39m 15s    ███░░░░░░░░░░░░░░░░░░░░░░  9.83%
+plinth         3h 0m 26s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.23%
+slacker-news   2h 9m 16s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.75%
 
-Total: 41 hrs 46 mins
+Total: 42 hrs 11 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
