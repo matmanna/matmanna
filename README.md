@@ -17,8 +17,8 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1796434932055">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1796434932055" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1796468388301">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1796468388301" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        30h 19m 32s   ██████████████░░░░░░░░░░░  52.89%
-Markdown       8h 9m 50s     ████░░░░░░░░░░░░░░░░░░░░░  14.24%
-TypeScript     6h 18m 41s    ███░░░░░░░░░░░░░░░░░░░░░░  11.01%
-Text           2h 25m 31s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.23%
-Astro          1h 53m 11s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.29%
+unknown        26h 14m 2s    ███████████████░░░░░░░░░░  56.29%
+Markdown       7h 24m 57s    ████░░░░░░░░░░░░░░░░░░░░░  15.91%
+TypeScript     4h 42m 45s    ███░░░░░░░░░░░░░░░░░░░░░░  10.11%
+Text           1h 47m 44s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.85%
+Astro          1h 21m 4s     █░░░░░░░░░░░░░░░░░░░░░░░░  2.90%
 
 💼 Projects:
-mytholog       16h 6m 8s     ████████░░░░░░░░░░░░░░░░░  31.01%
-matmanna       14h 10m 9s    ███████░░░░░░░░░░░░░░░░░░  27.28%
-slacker-news   5h 45m 35s    ███░░░░░░░░░░░░░░░░░░░░░░  11.09%
-marmalade-v2   4h 41m 8s     ███░░░░░░░░░░░░░░░░░░░░░░  9.02%
-openmotion     1h 55m 55s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.72%
+mytholog       12h 59m 51s   ████████░░░░░░░░░░░░░░░░░  30.83%
+matmanna       10h 22m 23s   ███████░░░░░░░░░░░░░░░░░░  24.61%
+slacker-news   5h 2m 22s     ███░░░░░░░░░░░░░░░░░░░░░░  11.95%
+marmalade-v2   4h 38m 8s     ███░░░░░░░░░░░░░░░░░░░░░░  11.00%
+openmotion     1h 55m 55s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.58%
 
-Total: 32 hrs 50 mins
+Total: 29 hrs 10 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
