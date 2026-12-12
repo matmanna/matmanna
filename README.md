@@ -17,18 +17,18 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797022419636">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797022419636" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797058899366">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797058899366" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(today)**
-- [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(3 days ago)**
-- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(4 days ago)**
-- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 week ago)**
+- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 day ago)**
+- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 day ago)**
+- [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(4 days ago)**
+- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(5 days ago)**
 - [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(1 week ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(1 month ago)**
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(1 month ago)**
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown                          30h 24m 12s   ██████████████░░░░░░░░░░░  54.86%
-TypeScript                       10h 17m 35s   █████░░░░░░░░░░░░░░░░░░░░  18.57%
-Markdown                         5h 52m 39s    ███░░░░░░░░░░░░░░░░░░░░░░  10.61%
-JavaScript                       3h 11m 48s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.77%
-Astro                            1h 57m 6s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.52%
+unknown        29h 28m 46s   ███████████████░░░░░░░░░░  58.63%
+TypeScript     8h 57m 50s    █████░░░░░░░░░░░░░░░░░░░░  17.83%
+Markdown       3h 53m 18s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.73%
+JavaScript     3h 11m 48s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.36%
+Astro          1h 57m 6s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.88%
 
 💼 Projects:
-mytholog                         24h 27m 42s   ███████████░░░░░░░░░░░░░░  42.78%
-matmanna                         15h 19m 21s   ███████░░░░░░░░░░░░░░░░░░  26.80%
-slacker-news                     6h 54m 43s    ████░░░░░░░░░░░░░░░░░░░░░  12.09%
-bugdex                           4h 39m 49s    ███░░░░░░░░░░░░░░░░░░░░░░  8.16%
-scratchfoundation__scratch-www   2h 14m 2s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.91%
+mytholog       21h 41m 21s   ███████████░░░░░░░░░░░░░░  41.36%
+matmanna       12h 23m 33s   ██████░░░░░░░░░░░░░░░░░░░  23.63%
+slacker-news   7h 11m 54s    ████░░░░░░░░░░░░░░░░░░░░░  13.73%
+bugdex         4h 29m 27s    ███░░░░░░░░░░░░░░░░░░░░░░  8.56%
+cardmax        2h 48m 52s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.37%
 
-Total: 34 hrs 58 mins
+Total: 33 hrs 13 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
