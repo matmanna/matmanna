@@ -17,8 +17,8 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797130832466">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797130832466" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797145450437">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797145450437" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        30h 8m 38s    ███████████████░░░░░░░░░░  59.13%
-TypeScript     8h 57m 50s    █████░░░░░░░░░░░░░░░░░░░░  17.58%
-Markdown       3h 53m 18s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.63%
-JavaScript     3h 11m 48s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.27%
-Astro          1h 57m 6s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.83%
+unknown        24h 3m 30s    ████████████████░░░░░░░░░  60.88%
+TypeScript     4h 27m 0s     ███░░░░░░░░░░░░░░░░░░░░░░  11.26%
+JavaScript     3h 11m 48s    ███░░░░░░░░░░░░░░░░░░░░░░  8.09%
+Markdown       3h 9m 58s     ███░░░░░░░░░░░░░░░░░░░░░░  8.01%
+Astro          1h 50m 34s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.66%
 
 💼 Projects:
-mytholog       22h 17m 50s   ███████████░░░░░░░░░░░░░░  41.98%
-matmanna       12h 23m 33s   ██████░░░░░░░░░░░░░░░░░░░  23.33%
-slacker-news   7h 11m 54s    ████░░░░░░░░░░░░░░░░░░░░░  13.55%
-bugdex         4h 29m 27s    ███░░░░░░░░░░░░░░░░░░░░░░  8.46%
-cardmax        2h 48m 52s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.30%
+mytholog       14h 58m 15s   ██████████░░░░░░░░░░░░░░░  36.29%
+matmanna       9h 25m 35s    ██████░░░░░░░░░░░░░░░░░░░  22.85%
+slacker-news   7h 21m 5s     █████░░░░░░░░░░░░░░░░░░░░  17.82%
+cardmax        2h 48m 52s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.82%
+bugdex         2h 46m 13s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.72%
 
-Total: 33 hrs 53 mins
+Total: 26 hrs 32 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
