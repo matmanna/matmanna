@@ -17,16 +17,16 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797311086014">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797311086014" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797385579346">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797385579346" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/New_York,_New_York">New York</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
 - [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 day ago)**
-- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(4 days ago)**
+- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(5 days ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(1 week ago)**
 - [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(1 week ago)**
 - [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(2 weeks ago)**
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        23h 38m 10s   ██████████████░░░░░░░░░░░  53.29%
-Markdown       5h 23m 21s    ████░░░░░░░░░░░░░░░░░░░░░  12.15%
-TypeScript     4h 18m 30s    ███░░░░░░░░░░░░░░░░░░░░░░  9.71%
-JavaScript     3h 11m 46s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.21%
-MDX            1h 57m 46s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.43%
+unknown        27h 39m 34s   ██████████████░░░░░░░░░░░  55.56%
+Markdown       5h 34m 48s    ███░░░░░░░░░░░░░░░░░░░░░░  11.21%
+TypeScript     4h 35m 33s    ███░░░░░░░░░░░░░░░░░░░░░░  9.23%
+JavaScript     3h 14m 9s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.50%
+MDX            1h 57m 46s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.94%
 
 💼 Projects:
-matmanna       13h 23m 50s   ████████░░░░░░░░░░░░░░░░░  29.43%
-mytholog       8h 50m 2s     █████░░░░░░░░░░░░░░░░░░░░  19.40%
-slacker-news   7h 0m 48s     ████░░░░░░░░░░░░░░░░░░░░░  15.41%
-cardmax        3h 36m 18s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.92%
-hacklas        3h 33m 36s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.82%
+matmanna       13h 44m 45s   ███████░░░░░░░░░░░░░░░░░░  27.46%
+mytholog       10h 8m 18s    ██████░░░░░░░░░░░░░░░░░░░  20.25%
+slacker-news   7h 53m 49s    ████░░░░░░░░░░░░░░░░░░░░░  15.78%
+hacklas        5h 24m 2s     ███░░░░░░░░░░░░░░░░░░░░░░  10.79%
+cardmax        3h 36m 18s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.20%
 
-Total: 26 hrs 4 mins
+Total: 30 hrs 2 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
