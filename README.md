@@ -17,11 +17,11 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797517105602">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797517105602" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797539237321">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797539237321" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/New_York,_New_York">New York</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        23h 19m 55s   ██████████████░░░░░░░░░░░  52.18%
-TypeScript     6h 22m 10s    ████░░░░░░░░░░░░░░░░░░░░░  14.24%
-Markdown       4h 48m 45s    ███░░░░░░░░░░░░░░░░░░░░░░  10.76%
-JavaScript     3h 23m 28s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.58%
-Text           1h 53m 50s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.24%
+unknown        23h 51m 31s   ██████████████░░░░░░░░░░░  52.61%
+TypeScript     6h 22m 10s    ████░░░░░░░░░░░░░░░░░░░░░  14.05%
+Markdown       4h 51m 58s    ███░░░░░░░░░░░░░░░░░░░░░░  10.73%
+JavaScript     3h 23m 28s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.48%
+Text           1h 57m 7s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.30%
 
 💼 Projects:
-matmanna       9h 16m 22s    ██████░░░░░░░░░░░░░░░░░░░  22.98%
-mytholog       7h 43m 21s    █████░░░░░░░░░░░░░░░░░░░░  19.14%
-hacklas        5h 31m 13s    ████░░░░░░░░░░░░░░░░░░░░░  13.68%
-slacker-news   4h 24m 28s    ███░░░░░░░░░░░░░░░░░░░░░░  10.92%
-Documents      3h 39m 16s    ███░░░░░░░░░░░░░░░░░░░░░░  9.06%
+matmanna       9h 32m 10s    ██████░░░░░░░░░░░░░░░░░░░  23.16%
+mytholog       7h 55m 59s    █████░░░░░░░░░░░░░░░░░░░░  19.27%
+hacklas        5h 31m 13s    ████░░░░░░░░░░░░░░░░░░░░░  13.41%
+slacker-news   4h 27m 44s    ███░░░░░░░░░░░░░░░░░░░░░░  10.84%
+Documents      3h 39m 16s    ███░░░░░░░░░░░░░░░░░░░░░░  8.88%
 
-Total: 24 hrs 58 mins
+Total: 25 hrs 32 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
