@@ -17,22 +17,22 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797457106180">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797457106180" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797470030998">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797470030998" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(today)**
-- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(5 days ago)**
+- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 day ago)**
+- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(6 days ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(1 week ago)**
 - [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(1 week ago)**
 - [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(2 weeks ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(1 month ago)**
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(1 month ago)**
-- [`betterbill`](https://github.com/matmanna/betterbill) - _Don't pay what you don't owe. Snap your hospital bill, finds questions, and advocates for you_ **(1 month ago)**
+- [`betterbill`](https://github.com/matmanna/betterbill) - _Don't pay what you don't owe. Snap your hospital bill, finds questions, and advocates for you_ **(2 months ago)**
 
 #### 📦  My latest projects
 
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        26h 19m 13s   ███████████████░░░░░░░░░░  59.20%
-Markdown       5h 2m 2s      ███░░░░░░░░░░░░░░░░░░░░░░  11.32%
-TypeScript     3h 29m 41s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.86%
-JavaScript     2h 54m 10s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.53%
-MDX            1h 20m 38s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.02%
+unknown        27h 46m 23s   ██████████████░░░░░░░░░░░  52.36%
+TypeScript     7h 21m 42s    ████░░░░░░░░░░░░░░░░░░░░░  13.88%
+Markdown       5h 45m 29s    ███░░░░░░░░░░░░░░░░░░░░░░  10.86%
+JavaScript     3h 37m 59s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.85%
+Text           1h 53m 50s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.58%
 
 💼 Projects:
-matmanna       11h 52m 22s   ███████░░░░░░░░░░░░░░░░░░  27.02%
-mytholog       8h 39m 58s    █████░░░░░░░░░░░░░░░░░░░░  19.73%
-slacker-news   6h 48m 54s    ████░░░░░░░░░░░░░░░░░░░░░  15.51%
-hacklas        5h 28m 7s     ████░░░░░░░░░░░░░░░░░░░░░  12.45%
-Documents      3h 38m 48s    ███░░░░░░░░░░░░░░░░░░░░░░  8.30%
+matmanna       12h 18m 53s   ███████░░░░░░░░░░░░░░░░░░  25.16%
+mytholog       9h 22m 17s    █████░░░░░░░░░░░░░░░░░░░░  19.15%
+slacker-news   7h 0m 48s     ████░░░░░░░░░░░░░░░░░░░░░  14.33%
+hacklas        5h 31m 13s    ███░░░░░░░░░░░░░░░░░░░░░░  11.28%
+Documents      3h 54m 33s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.99%
 
-Total: 27 hrs 41 mins
+Total: 29 hrs 37 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
