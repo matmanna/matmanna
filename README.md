@@ -17,21 +17,21 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797795354680">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797795354680" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797809874613">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797809874613" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Boston,_Massachusetts">Boston</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(today)**
+- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 day ago)**
 - [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 week ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(1 week ago)**
-- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(1 week ago)**
-- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(2 weeks ago)**
+- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(2 weeks ago)**
+- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(3 weeks ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(1 month ago)**
-- [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(1 month ago)**
+- [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(2 months ago)**
 - [`betterbill`](https://github.com/matmanna/betterbill) - _Don't pay what you don't owe. Snap your hospital bill, finds questions, and advocates for you_ **(2 months ago)**
 
 #### 📦  My latest projects
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        31h 28m 27s   ████████████████░░░░░░░░░  60.72%
-TypeScript     6h 31m 41s    ████░░░░░░░░░░░░░░░░░░░░░  12.59%
-Markdown       4h 55m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  9.51%
-JavaScript     2h 49m 4s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.44%
-Text           1h 23m 4s     █░░░░░░░░░░░░░░░░░░░░░░░░  2.67%
+unknown        34h 16m 5s   ████████████████░░░░░░░░░  62.44%
+TypeScript     6h 34m 31s   ███░░░░░░░░░░░░░░░░░░░░░░  11.98%
+Markdown       5h 2m 14s    ███░░░░░░░░░░░░░░░░░░░░░░  9.18%
+JavaScript     2h 49m 4s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.13%
+Text           1h 25m 4s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.58%
 
 💼 Projects:
-dactyl         9h 3m 25s     █████░░░░░░░░░░░░░░░░░░░░  19.47%
-mytholog       7h 31m 49s    █████░░░░░░░░░░░░░░░░░░░░  16.19%
-matmanna.dev   6h 17m 19s    ████░░░░░░░░░░░░░░░░░░░░░  13.52%
-hacklas        5h 31m 13s    ███░░░░░░░░░░░░░░░░░░░░░░  11.87%
-Documents      4h 44m 35s    ███░░░░░░░░░░░░░░░░░░░░░░  10.20%
+mytholog       9h 38m 17s   █████░░░░░░░░░░░░░░░░░░░░  19.50%
+dactyl         9h 37m 53s   █████░░░░░░░░░░░░░░░░░░░░  19.49%
+matmanna.dev   6h 17m 30s   ████░░░░░░░░░░░░░░░░░░░░░  12.73%
+hacklas        5h 31m 13s   ███░░░░░░░░░░░░░░░░░░░░░░  11.17%
+Documents      4h 51m 23s   ███░░░░░░░░░░░░░░░░░░░░░░  9.83%
 
-Total: 32 hrs 59 mins
+Total: 35 hrs 43 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
