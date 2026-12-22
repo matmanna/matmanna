@@ -17,8 +17,8 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797916036656">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797916036656" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797919665671">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797919665671" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        31h 3m 26s    █████████████████░░░░░░░░  64.36%
-TypeScript     5h 36m 26s    ███░░░░░░░░░░░░░░░░░░░░░░  11.62%
-Markdown       4h 50m 29s    ███░░░░░░░░░░░░░░░░░░░░░░  10.03%
-Text           2h 4m 26s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.30%
-JavaScript     1h 49m 40s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.79%
+unknown        31h 12m 35s   ████████████████░░░░░░░░░  63.90%
+TypeScript     5h 36m 26s    ███░░░░░░░░░░░░░░░░░░░░░░  11.48%
+Markdown       4h 53m 8s     ███░░░░░░░░░░░░░░░░░░░░░░  10.00%
+Text           2h 19m 32s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.76%
+JavaScript     1h 51m 40s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.81%
 
 💼 Projects:
-dactyl         11h 53m 20s   ███████░░░░░░░░░░░░░░░░░░  27.61%
-mytholog       11h 13m 7s    ███████░░░░░░░░░░░░░░░░░░  26.05%
-matmanna.dev   6h 28m 16s    ████░░░░░░░░░░░░░░░░░░░░░  15.03%
-slacker-news   2h 56m 33s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.83%
-bugdex         2h 26m 1s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.65%
+dactyl         12h 12m 37s   ████████░░░░░░░░░░░░░░░░░  28.14%
+mytholog       11h 13m 7s    ███████░░░░░░░░░░░░░░░░░░  25.86%
+matmanna.dev   6h 28m 16s    ████░░░░░░░░░░░░░░░░░░░░░  14.91%
+slacker-news   2h 56m 33s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.78%
+bugdex         2h 26m 1s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.61%
 
-Total: 33 hrs 3 mins
+Total: 33 hrs 22 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
