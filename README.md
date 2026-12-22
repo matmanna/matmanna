@@ -17,17 +17,17 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797894425161">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797894425161" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/dark?style=plain&v=1797916036656">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1797916036656" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Boston,_Massachusetts">Boston</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 day ago)**
+- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(2 days ago)**
 - [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 week ago)**
-- [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(1 week ago)**
+- [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(2 weeks ago)**
 - [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(2 weeks ago)**
 - [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(3 weeks ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(1 month ago)**
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        34h 51m 40s   ████████████████░░░░░░░░░  62.43%
-TypeScript     6h 32m 59s    ███░░░░░░░░░░░░░░░░░░░░░░  11.73%
-Markdown       5h 8m 58s     ███░░░░░░░░░░░░░░░░░░░░░░  9.22%
-JavaScript     2h 31m 48s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.53%
-Text           1h 53m 26s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.39%
+unknown        31h 3m 26s    █████████████████░░░░░░░░  64.36%
+TypeScript     5h 36m 26s    ███░░░░░░░░░░░░░░░░░░░░░░  11.62%
+Markdown       4h 50m 29s    ███░░░░░░░░░░░░░░░░░░░░░░  10.03%
+Text           2h 4m 26s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.30%
+JavaScript     1h 49m 40s    █░░░░░░░░░░░░░░░░░░░░░░░░  3.79%
 
 💼 Projects:
-mytholog       11h 32m 41s   ██████░░░░░░░░░░░░░░░░░░░  23.23%
-dactyl         9h 57m 31s    ██████░░░░░░░░░░░░░░░░░░░  20.04%
-matmanna.dev   6h 28m 16s    ████░░░░░░░░░░░░░░░░░░░░░  13.02%
-hacklas        5h 31m 13s    ███░░░░░░░░░░░░░░░░░░░░░░  11.11%
-Documents      3h 43m 27s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.49%
+dactyl         11h 53m 20s   ███████░░░░░░░░░░░░░░░░░░  27.61%
+mytholog       11h 13m 7s    ███████░░░░░░░░░░░░░░░░░░  26.05%
+matmanna.dev   6h 28m 16s    ████░░░░░░░░░░░░░░░░░░░░░  15.03%
+slacker-news   2h 56m 33s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.83%
+bugdex         2h 26m 1s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.65%
 
-Total: 36 hrs 34 mins
+Total: 33 hrs 3 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
