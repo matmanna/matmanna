@@ -17,18 +17,18 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798147872874">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798147872874" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798162332851">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798162332851" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Boston,_Massachusetts">Boston</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(4 days ago)**
-- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 week ago)**
+- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(1 day ago)**
+- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(5 days ago)**
+- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(2 weeks ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(2 weeks ago)**
-- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(2 weeks ago)**
 - [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(3 weeks ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(2 months ago)**
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(2 months ago)**
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown          45h 48m 58s   ██████████████████░░░░░░░  69.48%
-Text             5h 58m 36s    ███░░░░░░░░░░░░░░░░░░░░░░  9.06%
-Markdown         4h 38m 44s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.04%
-Python           2h 53m 7s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.38%
-TypeScript       1h 50m 44s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.80%
+unknown          49h 33m 23s   ██████████████████░░░░░░░  70.95%
+Text             5h 58m 36s    ███░░░░░░░░░░░░░░░░░░░░░░  8.56%
+Markdown         4h 43m 41s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.77%
+Python           2h 53m 7s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.13%
+TypeScript       1h 50m 44s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.64%
 
 💼 Projects:
-dactyl           32h 29m 11s   ██████████████░░░░░░░░░░░  52.69%
-mytholog         15h 45m 17s   ███████░░░░░░░░░░░░░░░░░░  25.55%
-matmanna.dev     6h 23m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  10.38%
-Documents        2h 1m 44s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.29%
-mytholog-share   1h 16m 2s     █░░░░░░░░░░░░░░░░░░░░░░░░  2.06%
+dactyl           36h 17m 48s   ██████████████░░░░░░░░░░░  55.44%
+mytholog         15h 45m 17s   ███████░░░░░░░░░░░░░░░░░░  24.07%
+matmanna.dev     6h 23m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  9.77%
+Documents        2h 1m 44s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.10%
+mytholog-share   1h 16m 2s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.94%
 
-Total: 48 hrs 58 mins
+Total: 52 hrs 46 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
