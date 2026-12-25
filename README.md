@@ -17,11 +17,11 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798162332851">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798162332851" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798191753111">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798191753111" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Boston,_Massachusetts">Boston</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown          49h 33m 23s   ██████████████████░░░░░░░  70.95%
-Text             5h 58m 36s    ███░░░░░░░░░░░░░░░░░░░░░░  8.56%
-Markdown         4h 43m 41s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.77%
-Python           2h 53m 7s     ██░░░░░░░░░░░░░░░░░░░░░░░  4.13%
-TypeScript       1h 50m 44s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.64%
+unknown          50h 58m 39s   ███████████████████░░░░░░  72.62%
+Text             5h 49m 52s    ███░░░░░░░░░░░░░░░░░░░░░░  8.31%
+Markdown         4h 2m 4s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.75%
+Python           2h 46m 2s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.94%
+TypeScript       1h 50m 44s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.63%
 
 💼 Projects:
-dactyl           36h 17m 48s   ██████████████░░░░░░░░░░░  55.44%
-mytholog         15h 45m 17s   ███████░░░░░░░░░░░░░░░░░░  24.07%
-matmanna.dev     6h 23m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  9.77%
-Documents        2h 1m 44s     █░░░░░░░░░░░░░░░░░░░░░░░░  3.10%
-mytholog-share   1h 16m 2s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.94%
+dactyl           39h 0m 10s    ███████████████░░░░░░░░░░  57.49%
+mytholog         18h 43m 21s   ███████░░░░░░░░░░░░░░░░░░  27.60%
+matmanna.dev     4h 12m 58s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.21%
+Documents        1h 29m 18s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.19%
+mytholog-share   1h 16m 2s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.87%
 
-Total: 52 hrs 46 mins
+Total: 54 hrs 3 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
