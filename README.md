@@ -17,48 +17,48 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798326595089">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798326595089" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798341184188">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798341184188" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(2 days ago)**
-- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(6 days ago)**
+- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal multiplexer for coding agents w/ Herdr's base, Rex's standards, and your flow._ **(1 day ago)**
+- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(3 days ago)**
+- [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 week ago)**
 - [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(2 weeks ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(2 weeks ago)**
 - [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(3 weeks ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(2 months ago)**
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(2 months ago)**
-- [`betterbill`](https://github.com/matmanna/betterbill) - _Don't pay what you don't owe. Snap your hospital bill, finds questions, and advocates for you_ **(2 months ago)**
 
 #### 📦  My latest projects
 
+- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal multiplexer for coding agents w/ Herdr's base, Rex's standards, and your flow._
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._
 - [`betterbill`](https://github.com/matmanna/betterbill) - _Don't pay what you don't owe. Snap your hospital bill, finds questions, and advocates for you_
 - [`callcoach`](https://github.com/matmanna/callcoach) - _Operating system for nonprofit outreach coordinator observability, capture improvement + private, on-device copilot for outreach_
-- [`yinzone`](https://github.com/matmanna/yinzone) - _Operating System powering the burgh's build chain. Made for AI Horizons 2026 Hackathon_
 
 #### 📡  My [_`hackatime`_](https://hackatime.hackclub.com) stats from this week
 
 ```text
 💾 Languages:
-unknown          59h 32m 42s   ████████████████████░░░░░  79.87%
-Text             5h 35m 43s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.51%
-Python           2h 7m 15s     █░░░░░░░░░░░░░░░░░░░░░░░░  2.84%
-TypeScript       1h 50m 44s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.48%
-Markdown         1h 48m 35s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.43%
+unknown          61h 46m 0s   █████████████████████░░░░  80.45%
+Text             5h 35m 43s   ██░░░░░░░░░░░░░░░░░░░░░░░  7.29%
+Python           2h 7m 15s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.76%
+TypeScript       1h 50m 44s   █░░░░░░░░░░░░░░░░░░░░░░░░  2.40%
+Markdown         1h 48m 35s   █░░░░░░░░░░░░░░░░░░░░░░░░  2.36%
 
 💼 Projects:
-dactyl           40h 48m 5s    ██████████████░░░░░░░░░░░  53.66%
-mytholog         27h 32m 21s   ██████████░░░░░░░░░░░░░░░  36.22%
-matmanna.dev     2h 0m 7s      █░░░░░░░░░░░░░░░░░░░░░░░░  2.63%
-mytholog-share   1h 16m 2s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.67%
-Documents        59m 36s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.31%
+dactyl           41h 35m 3s   ██████████████░░░░░░░░░░░  53.01%
+mytholog         29h 1m 18s   ██████████░░░░░░░░░░░░░░░  37.00%
+matmanna.dev     2h 0m 7s     █░░░░░░░░░░░░░░░░░░░░░░░░  2.55%
+mytholog-share   1h 16m 2s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.62%
+Documents        59m 36s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.27%
 
-Total: 62 hrs 38 mins
+Total: 64 hrs 51 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
