@@ -17,20 +17,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798406206740">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798406206740" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798420846790">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798420846790" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal multiplexer for coding agents w/ Herdr's base, Rex's standards, and your flow._ **(1 day ago)**
-- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(3 days ago)**
+- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal multiplexer for coding agents w/ Herdr's base, Rex's standards, and your flow._ **(2 days ago)**
+- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(4 days ago)**
 - [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 week ago)**
 - [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(2 weeks ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(2 weeks ago)**
-- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(3 weeks ago)**
+- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(4 weeks ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(2 months ago)**
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(2 months ago)**
 
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown        59h 22m 33s   █████████████████████░░░░  81.58%
-Text           5h 29m 33s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.55%
-Python         2h 7m 15s     █░░░░░░░░░░░░░░░░░░░░░░░░  2.91%
-Markdown       1h 31m 16s    █░░░░░░░░░░░░░░░░░░░░░░░░  2.09%
-TypeScript     1h 12m 57s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.67%
+unknown          62h 57m 27s   ████████████░░░░░░░░░░░░░  47.30%
+Text             17h 0m 55s    ████░░░░░░░░░░░░░░░░░░░░░  12.78%
+Python           12h 35m 24s   ███░░░░░░░░░░░░░░░░░░░░░░  9.46%
+TypeScript       12h 26m 15s   ███░░░░░░░░░░░░░░░░░░░░░░  9.34%
+Markdown         9h 54m 55s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.45%
 
 💼 Projects:
-dactyl         40h 50m 57s   ██████████████░░░░░░░░░░░  55.87%
-mytholog       26h 51m 1s    ██████████░░░░░░░░░░░░░░░  36.73%
-matmanna.dev   1h 3m 44s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.45%
-matrix-os      47m 58s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.09%
-slacker-news   41m 29s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.95%
+dactyl           43h 47m 23s   ████████████░░░░░░░░░░░░░  47.80%
+mytholog         30h 15m 4s    █████████░░░░░░░░░░░░░░░░  33.02%
+mytholog-share   10h 5m 53s    ███░░░░░░░░░░░░░░░░░░░░░░  11.02%
+hacklas          1h 11m 30s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.30%
+matmanna.dev     1h 5m 53s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.20%
 
-Total: 62 hrs 20 mins
+Total: 66 hrs 13 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
