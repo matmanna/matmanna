@@ -17,16 +17,16 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798511523023">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798511523023" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798542255291">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798542255291" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Boston,_Massachusetts">Boston</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
+- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal w/ Herdr's base, Rex's polish, and your flow._ **(today)**
 - [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 day ago)**
-- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal w/ Herdr's base, Rex's polish, and your flow._ **(1 day ago)**
 - [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(5 days ago)**
 - [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 week ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(3 weeks ago)**
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown          68h 57m 38s   █████████████░░░░░░░░░░░░  51.55%
-Text             16h 1m 50s    ███░░░░░░░░░░░░░░░░░░░░░░  11.98%
-Python           12h 21m 26s   ███░░░░░░░░░░░░░░░░░░░░░░  9.24%
-TypeScript       10h 39m 7s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.96%
-Markdown         8h 44m 32s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.54%
+unknown          71h 8m 46s    ██████████████░░░░░░░░░░░  54.14%
+Text             14h 43m 27s   ███░░░░░░░░░░░░░░░░░░░░░░  11.21%
+Python           11h 47m 9s    ███░░░░░░░░░░░░░░░░░░░░░░  8.97%
+TypeScript       9h 37m 20s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.32%
+Markdown         8h 33m 10s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.51%
 
 💼 Projects:
-dactyl           53h 44m 27s   ███████████████░░░░░░░░░░  56.47%
-mytholog         27h 19m 29s   ████████░░░░░░░░░░░░░░░░░  28.71%
-mytholog-share   8h 20m 31s    ███░░░░░░░░░░░░░░░░░░░░░░  8.77%
+dactyl           56h 27m 13s   ███████████████░░░░░░░░░░  59.36%
+mytholog         25h 31m 5s    ███████░░░░░░░░░░░░░░░░░░  26.83%
+mytholog-share   8h 2m 49s     ███░░░░░░░░░░░░░░░░░░░░░░  8.46%
 hacklas          1h 16m 39s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.34%
 matrix-os        1h 4m 25s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.13%
 
-Total: 72 hrs 41 mins
+Total: 73 hrs 31 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
