@@ -17,26 +17,26 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798571356279">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798571356279" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798590498764">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798590498764" width="742">
 </picture>
 
 <details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal w/ Herdr's base, Rex's polish, and your flow._ **(today)**
-- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 day ago)**
-- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(5 days ago)**
+- [`dactyl`](https://github.com/matmanna/dactyl) - _open source terminal w/ Herdr's base, Rex's polish, & for you to fly_ **(1 day ago)**
+- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(2 days ago)**
+- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(6 days ago)**
 - [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 week ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(3 weeks ago)**
-- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(4 weeks ago)**
+- [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(1 month ago)**
 - [`mayfly`](https://github.com/monpon/mayfly) - _Mayfly: an autonomous drone swarm for indoor search and rescue. Many small, affordable drones explore a damaged building in parallel and fuse what they see into one shared 3D map, feeding a rescue dashboard with live feeds, survivor locations, estimated vitals, hazards and routes. CalHacks 13._ **(2 months ago)**
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._ **(2 months ago)**
 
 #### 📦  My latest projects
 
-- [`dactyl`](https://github.com/matmanna/dactyl) - _Open source terminal w/ Herdr's base, Rex's polish, and your flow._
+- [`dactyl`](https://github.com/matmanna/dactyl) - _open source terminal w/ Herdr's base, Rex's polish, & for you to fly_
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._
 - [`betterbill`](https://github.com/matmanna/betterbill) - _Don't pay what you don't owe. Snap your hospital bill, finds questions, and advocates for you_
 - [`callcoach`](https://github.com/matmanna/callcoach) - _Operating system for nonprofit outreach coordinator observability, capture improvement + private, on-device copilot for outreach_
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown          73h 48m 7s    ██████████████░░░░░░░░░░░  55.02%
-Text             14h 43m 27s   ███░░░░░░░░░░░░░░░░░░░░░░  10.98%
-Python           11h 49m 9s    ███░░░░░░░░░░░░░░░░░░░░░░  8.81%
-TypeScript       9h 37m 20s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.17%
-Markdown         8h 35m 10s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.40%
+unknown          76h 38m 19s   ██████████████░░░░░░░░░░░  55.94%
+Text             14h 43m 27s   ███░░░░░░░░░░░░░░░░░░░░░░  10.75%
+Python           11h 49m 9s    ███░░░░░░░░░░░░░░░░░░░░░░  8.63%
+TypeScript       9h 37m 20s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.02%
+Markdown         8h 37m 42s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.30%
 
 💼 Projects:
-dactyl           59h 6m 34s    ████████████████░░░░░░░░░  60.47%
-mytholog         25h 31m 5s    ███████░░░░░░░░░░░░░░░░░░  26.10%
-mytholog-share   8h 2m 49s     ███░░░░░░░░░░░░░░░░░░░░░░  8.23%
-hacklas          1h 16m 39s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.31%
-matrix-os        1h 4m 25s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.10%
+dactyl           61h 56m 46s   ████████████████░░░░░░░░░  61.57%
+mytholog         25h 31m 5s    ███████░░░░░░░░░░░░░░░░░░  25.37%
+mytholog-share   8h 2m 49s     ██░░░░░░░░░░░░░░░░░░░░░░░  8.00%
+hacklas          1h 16m 39s    █░░░░░░░░░░░░░░░░░░░░░░░░  1.27%
+matrix-os        1h 4m 25s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.07%
 
-Total: 76 hrs 10 mins
+Total: 79 hrs 2 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
