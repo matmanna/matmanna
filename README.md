@@ -25,9 +25,9 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
   
 #### 🏗️  The latest repos I've pushed to
 
-- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(today)**
-- [`dactyl`](https://github.com/matmanna/dactyl) - _open source terminal w/ Herdr's base, Rex's polish, & for you to fly_ **(today)**
-- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(6 days ago)**
+- [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 day ago)**
+- [`dactyl`](https://github.com/matmanna/dactyl) - _open source terminal w/ Herdr's base, Rex's polish, & for you to fly_ **(1 day ago)**
+- [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(1 week ago)**
 - [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 week ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(3 weeks ago)**
 - [`website`](https://github.com/builders-collective-psu/website) - _Builder's Collective PSU website_ **(1 month ago)**
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown          78h 17m 51s   ████████████████░░░░░░░░░  61.25%
-Text             11h 2m 45s    ███░░░░░░░░░░░░░░░░░░░░░░  8.64%
-Python           10h 8m 59s    ██░░░░░░░░░░░░░░░░░░░░░░░  7.94%
-Markdown         7h 50m 39s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.14%
-TypeScript       6h 55m 41s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.42%
+unknown          78h 47m 10s   ████████████████░░░░░░░░░  61.33%
+Text             11h 2m 45s    ███░░░░░░░░░░░░░░░░░░░░░░  8.60%
+Python           10h 14m 11s   ██░░░░░░░░░░░░░░░░░░░░░░░  7.97%
+Markdown         7h 50m 39s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.11%
+TypeScript       6h 55m 41s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.39%
 
 💼 Projects:
-dactyl           64h 27m 3s    █████████████████░░░░░░░░  67.60%
-mytholog         21h 15m 22s   ██████░░░░░░░░░░░░░░░░░░░  22.29%
-mytholog-share   5h 39m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.93%
-hacklas          1h 8m 3s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.19%
-matrix-os        1h 4m 25s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.13%
+dactyl           64h 57m 59s   █████████████████░░░░░░░░  67.74%
+mytholog         21h 15m 22s   ██████░░░░░░░░░░░░░░░░░░░  22.16%
+mytholog-share   5h 39m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.90%
+hacklas          1h 8m 3s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.18%
+matrix-os        1h 4m 25s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.12%
 
-Total: 79 hrs 20 mins
+Total: 79 hrs 51 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
