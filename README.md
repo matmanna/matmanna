@@ -17,16 +17,16 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 ### what i'm up to `:now`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798668164779">
-  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798668164779" width="742">
+  <source media="(prefers-color-scheme: dark)" srcset="https://location.matmanna.dev/light?style=plain&v=1798717393071">
+  <img alt="Map of where I am right now" src="https://location.matmanna.dev/light?style=plain&v=1798717393071" width="742">
 </picture>
 
-<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Landover,_Maryland">Landover</a>,<sub> (expand for stats!)</sub> but also: </summary>
+<details><summary>Recently, I've been shipping from <a href="https://en.wikipedia.org/wiki/Pennsylvania">Pennsylvania</a>,<sub> (expand for stats!)</sub> but also: </summary>
   
 #### 🏗️  The latest repos I've pushed to
 
+- [`dactyl`](https://github.com/matmanna/dactyl) - _polished terminal compatible with Herdr & Rex, but made for you to fly_ **(today)**
 - [`matmanna.dev`](https://github.com/matmanna/matmanna.dev) - _personal site ~v4~v1_ **(1 day ago)**
-- [`dactyl`](https://github.com/matmanna/dactyl) - _open source terminal w/ Herdr's base, Rex's polish, & for you to fly_ **(1 day ago)**
 - [`indigest`](https://github.com/matmanna/indigest) - _private slack bridge for api, webhook, rss, and pub/sub_ **(1 week ago)**
 - [`slacker-news`](https://github.com/hackclub/slacker-news) - _official news from hack club_ **(1 week ago)**
 - [`dns`](https://github.com/hackclub/dns) - _🕹 Manage Hack Club's DNS through a GitHub repository_ **(3 weeks ago)**
@@ -36,7 +36,7 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 #### 📦  My latest projects
 
-- [`dactyl`](https://github.com/matmanna/dactyl) - _open source terminal w/ Herdr's base, Rex's polish, & for you to fly_
+- [`dactyl`](https://github.com/matmanna/dactyl) - _polished terminal compatible with Herdr & Rex, but made for you to fly_
 - [`pointmaxx`](https://github.com/matmanna/pointmaxx) - _The right card at every checkout._
 - [`betterbill`](https://github.com/matmanna/betterbill) - _Don't pay what you don't owe. Snap your hospital bill, finds questions, and advocates for you_
 - [`callcoach`](https://github.com/matmanna/callcoach) - _Operating system for nonprofit outreach coordinator observability, capture improvement + private, on-device copilot for outreach_
@@ -45,20 +45,20 @@ Outside of computing, I’m also a guitarist, competition aficionado<sup id="fnr
 
 ```text
 💾 Languages:
-unknown          78h 47m 10s   ████████████████░░░░░░░░░  61.33%
-Text             11h 2m 45s    ███░░░░░░░░░░░░░░░░░░░░░░  8.60%
-Python           10h 14m 11s   ██░░░░░░░░░░░░░░░░░░░░░░░  7.97%
-Markdown         7h 50m 39s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.11%
-TypeScript       6h 55m 41s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.39%
+unknown          74h 15m 15s   ██████████████████░░░░░░░  68.02%
+Text             7h 32m 55s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.91%
+Python           6h 43m 55s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.17%
+Markdown         5h 19m 25s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.88%
+TypeScript       5h 14m 10s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.80%
 
 💼 Projects:
-dactyl           64h 57m 59s   █████████████████░░░░░░░░  67.74%
-mytholog         21h 15m 22s   ██████░░░░░░░░░░░░░░░░░░░  22.16%
-mytholog-share   5h 39m 21s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.90%
-hacklas          1h 8m 3s      █░░░░░░░░░░░░░░░░░░░░░░░░  1.18%
-matrix-os        1h 4m 25s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.12%
+dactyl           60h 59m 36s   ██████████████████░░░░░░░  70.35%
+mytholog         17h 53m 16s   ██████░░░░░░░░░░░░░░░░░░░  20.63%
+mytholog-share   4h 13m 20s    ██░░░░░░░░░░░░░░░░░░░░░░░  4.87%
+matrix-os        1h 4m 25s     █░░░░░░░░░░░░░░░░░░░░░░░░  1.24%
+matmanna         51m 25s       █░░░░░░░░░░░░░░░░░░░░░░░░  0.99%
 
-Total: 79 hrs 51 mins
+Total: 75 hrs 12 mins
 ```
 
 _auto updates on the hour via [**`taciturnaxolotl/markscribe`**](https://github.com/taciturnaxolotl/markscribe)_
